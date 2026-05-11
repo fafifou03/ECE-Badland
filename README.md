@@ -72,4 +72,4 @@ Le programme charge ses images avec des chemins relatifs. Si vous reconstruisez 
 
 ## Contexte
 
-Ce projet a ete realise dans le cadre d'un cours d'informatique a l'ECE, par une equipe de 4 etudiants : Rosano, Suhr, Hasanov et Zribi.
+Ce projet a ete realise dans le cadre d'un cours d'informatique a l'ECE, par une equipe de 4 etudiants.
