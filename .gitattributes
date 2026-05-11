@@ -1,0 +1,8 @@
+# Keep generated IDE/build files out of GitHub language statistics.
+.idea/** linguist-generated=true
+cmake-build-debug/** linguist-generated=true
+docs/screenshots/** linguist-documentation=true
+
+# Make the source language explicit for GitHub Linguist.
+*.c linguist-language=C
+*.h linguist-language=C

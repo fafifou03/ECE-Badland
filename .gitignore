@@ -1,0 +1,19 @@
+# IDE files
+.idea/
+
+# CMake / build outputs
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+build.ninja
+.ninja_*
+Testing/
+
+# Compiled binaries and objects
+*.exe
+*.obj
+*.o
+*.a
