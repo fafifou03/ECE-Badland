@@ -1,33 +1,33 @@
 # ECE Badland
 
-Projet de jeu en C inspire de Badland, realise en equipe de 4 pendant les cours d'informatique a l'ECE.
+A team of four built this Badland-inspired C game for a computer science course at ECE.
 
-Le joueur controle un petit dragon dans un univers en scrolling horizontal. L'objectif est de traverser les niveaux en evitant les obstacles, en utilisant les bonus, et en atteignant la fin du parcours.
+You guide a small dragon through side-scrolling levels. Dodge obstacles, collect power-ups, and reach the end of each course.
 
-## Apercu
+## Preview
 
-![Niveau 1](docs/screenshots/level-1.png)
+![Level 1](docs/screenshots/level-1.png)
 
-![Niveau 2](docs/screenshots/level-2.png)
+![Level 2](docs/screenshots/level-2.png)
 
-![Niveau 3](docs/screenshots/level-3.png)
+![Level 3](docs/screenshots/level-3.png)
 
-## Fonctionnalites
+## Features
 
-- Jeu 2D en C avec Allegro 4.
-- Trois niveaux avec decors differents et scrolling horizontal.
-- Detection de collisions par analyse des pixels du decor.
-- Systeme de bonus et malus : clones, vitesse, taille, immunite, obstacles dynamiques.
-- Checkpoints pour reprendre la progression.
-- Menus, saisie du nom du joueur, ecrans de victoire et de defaite.
+- 2D gameplay in C using Allegro 4
+- Three side-scrolling levels, each with a different environment
+- Pixel-based collision detection against the scenery
+- Power-ups, penalties, and dynamic obstacles that affect cloning, speed, size, and immunity
+- Checkpoints for resuming play
+- Menus, player name entry, and victory and defeat screens
 
 ## Technologies
 
-- Langage : C
-- Bibliotheque graphique : Allegro 4.4
-- Build : CMake / MinGW
+- Language: C
+- Graphics library: Allegro 4.4
+- Build tools: CMake and MinGW
 
-## Structure du projet
+## Project structure
 
 ```text
 .
@@ -43,33 +43,33 @@ Le joueur controle un petit dragon dans un univers en scrolling horizontal. L'ob
 |-- pic.c / pic.h
 |-- CMakeLists.txt
 |-- cmake-build-debug/
-|   |-- assets BMP
+|   |-- BMP assets
 |   |-- projetbadland.exe
 |-- docs/screenshots/
 ```
 
-## Lancer le projet
+## Run the game
 
-Le projet a ete developpe sous Windows avec MinGW et Allegro 4.4.
+We developed the game on Windows using MinGW and Allegro 4.4.
 
-Pour lancer directement la version fournie, ouvrir `cmake-build-debug/projetbadland.exe` depuis le dossier `cmake-build-debug`, afin que les fichiers `.bmp` soient trouves par le programme.
+To run the bundled version, open `projetbadland.exe` from the `cmake-build-debug` directory so the game can find its `.bmp` files.
 
-Pour reconstruire le projet :
+To rebuild the game, run:
 
 ```bash
 cmake -S . -B build -G "MinGW Makefiles"
 cmake --build build
 ```
 
-Le programme charge ses images avec des chemins relatifs. Si vous reconstruisez dans un autre dossier, copiez les assets `.bmp` a cote de l'executable genere, ou lancez l'executable depuis un dossier contenant ces assets.
+The game loads images using relative paths. If you build it in another directory, copy the `.bmp` assets next to the executable or start the game from a directory containing those assets.
 
-## Commandes
+## Controls
 
-- `Espace` : faire voler le dragon / demarrer une action selon l'ecran.
-- `B` : retour au menu depuis certains ecrans.
-- `Echap` : quitter.
-- `Entree` : valider la saisie du nom.
+- **Space** makes the dragon fly or starts an action, depending on the screen.
+- **B** returns to the menu from certain screens.
+- **Esc** quits the game.
+- **Enter** confirms the player’s name.
 
-## Contexte
+## Course context
 
-Ce projet a ete realise dans le cadre d'un cours d'informatique a l'ECE, par une equipe de 4 etudiants.
+Four ECE students developed this game together as part of their computer science coursework.
